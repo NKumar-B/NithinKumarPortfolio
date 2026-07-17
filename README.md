@@ -127,4 +127,4 @@ The portfolio is meticulously optimized for all screen sizes:
 
 * **Email:** [nithinkumarbadduluri@gmail.com](mailto:nithinkumarbadduluri@gmail.com)
 * **LinkedIn:** [@Nithin Kumar Badduluri]([www.linkedin.com/in/nithin-kumar-badduluri-3942512a6](https://www.linkedin.com/in/nithin-kumar-badduluri-3942512a6))
-* **GitHub:** [@NKumar-B](https://github.com/NKumar-B)
+* **GitHub:** [@NKumar-B](https://github.com/NKumar-B)"# NithinKumarPortfolio" 
