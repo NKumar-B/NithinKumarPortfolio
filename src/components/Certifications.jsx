@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { FaAward, FaCertificate, FaUniversity, FaFingerprint, FaExternalLinkAlt, FaCheckCircle, FaChevronLeft, FaChevronRight } from 'react-icons/fa';
 
-const Achievements = () => {
+const Certifications = () => {
   const scrollRef = useRef(null);
 
   // Dynamic Scroll Logic
@@ -17,15 +17,71 @@ const Achievements = () => {
   };
 
   const certifications = [
-     {
-      title: "My Bharat Budget Quest 2026",
-      issuer: "Ministry of Youth Affairs and Sports",
-      date: "17 Feb 2026",
-      credentialId: "Participation Certificate",
-      link: "\ MyBharat_2026.jpeg",
-      skills: ["Financial Analysis","Budget Management"],
+    {
+      title: "Java Certification",
+      issuer: "HackerRank",
+      date: "22 Jul 2026",
+      credentialId: "CFE7BCDOA719",
+      link: "\java_basic certificate_HackerRank.pdf",
+      skills: ["Java","OOPs Concepts","Core Java","Basic Programming"],
       icon: <FaUniversity />
     },
+     {
+      title: "AI for Beginners",
+      issuer: "HP Life & HP Foundation",
+      date: "17 Jul 2026",
+      credentialId: "65d0f9fc-bc86-4ecb-9245-a3847ca2f580",
+      link: "\HP_AI_Fondations_certificate.pdf",
+      skills: ["AI","Machine Learning","Deep Learning","Neural Networks", "AI Ethics"],
+      icon: <FaUniversity />
+    },
+    {
+      title: "CSS Certification",
+      issuer: "HackerRank",
+      date: "16 Jul 2026",
+      credentialId: "771CE7971960",
+      link: "\css_certificate_HackerRank.pdf",
+      skills: ["CSS","Front-end Development"],
+      icon: <FaUniversity />
+    },
+
+    {
+      title: "Introduction to Prompt Engineering",
+      issuer: "Simplilearn Skillup",
+      date: "10 Jun 2026",
+      credentialId: "10332544",
+      link: "\Prompt_Engineering_Certification.pdf",
+      skills: ["Prompt Engineering","Generative AI","Large Language Models (LLMs)", "Prompt Design Principles"],
+      icon: <FaUniversity />
+    },
+    {
+      title: "AI Fundamentals:Foundations for Understanding AI",
+      issuer: "IBM SkillsBuild",
+      date: "03 Jun 2026",
+      credentialId: "Course Code-10000162",
+      link: "\AIFundamentalsFoundationsforUnderstandingAI_Badge.pdf",
+      skills: ["AI","Machine Learning","Deep Learning","Neural Networks", "AI Ethics"],
+      icon: <FaUniversity />
+    },
+    {
+      title: "SEBI Investor Awareness Certification",
+      issuer: "SEBI &NISM",
+      date: "31 May 2026",
+      credentialId: "NISM20260000412279-001",
+      link: "\SEBI_Certification.pdf",
+      skills: ["InvestmentAwareness","FinancialLiteracy","CapitalMarkets","SecuritiesMarkets"],
+      icon: <FaUniversity />
+    },
+    {
+      title: "Geodata Processing using Python and Machine Learning",
+      issuer: "IIRS(ISRO)",
+      date: "08 May 2026",
+      credentialId: "bc47ce669826bddc52e38c7949fd5d30",
+      link: "\IIRs(ISRO).pdf",
+      skills: ["Python", "ML","AI","Geospatial Data Analysis"],
+      icon: <FaUniversity />
+    },
+
     {
       title: "AWS Academy Graduate-ML for NLP",
       issuer: "AWS (Credly)",
@@ -62,33 +118,7 @@ const Achievements = () => {
       skills: ["IoT", "MicroControllers","Communication Protocols","UAV's"],
       icon: <FaUniversity />
     },
-     {
-      title: "Paper Presentation(PEN TO PODIUM)",
-      issuer: "Madanapalle Institute of Technology & Science",
-      date: "12 Sep 2025",
-      credentialId: "Participation Certificate",
-      link: "/Mits_paper_presentation.PDF",
-      skills: ["Presentation Skills","Documentation Work","Problem Solving"],
-      icon: <FaUniversity />
-    },
-    {
-      title: "Innovation Ambassador(IA)",
-      issuer: "AICTE (IIC, Ministry of Education)",
-      date: "9 Sep 2025",
-      credentialId: "IA/Foundation/1072967",
-      link: "\Innovation_Ambassador_IA_merged.pdf",
-      skills: ["Entrepreneurship Development","Pre-Incubation & Incubation Management","Intellectual Property Rights (IPR) & Technology Transfer"],
-      icon: <FaUniversity />
-    },
-    {
-      title: "Paper Presentation(AITHERONML 2K25)",
-      issuer: "Kuppam Engineering College",
-      date: "22 Aug 2025",
-      credentialId: "Participation Certificate",
-      link: "\KUPPAM_3RD_WINNER.pdf",
-      skills: ["Presentation Skills","Documentation Work","Problem Solving"],
-      icon: <FaUniversity />
-    },
+
     {
       title: "Machine Learning With Python",
       issuer: "IBM (Cognitive Class )",
@@ -116,15 +146,7 @@ const Achievements = () => {
       skills: ["HTML Crash Course"],
       icon: <FaUniversity />
     },
-    {
-      title: "Paper Presentation (CRATE-2025)",
-      issuer: "Vemu Institute of Technology",
-      date: "28 Feb 2025",
-      credentialId: "Participation Certificate",
-      link: " \ vemu_paper_presentation.pdf",
-      skills: ["Presentation Skills","Documentation Work","Problem Solving"],
-      icon: <FaUniversity />
-    },
+
     {
       title: "SQL and Relational Databases 101",
       issuer: "IBM Developer Skills Network (Cognitive Class)",
@@ -195,7 +217,7 @@ const Achievements = () => {
       <style>{`
         /* Section Background */
         .achievements-section {
-          background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+          background: transparent;
           padding: 80px 0;
           position: relative;
           overflow: hidden;
@@ -482,10 +504,10 @@ const Achievements = () => {
         }
       `}</style>
 
-      <section id="achievements" className="section achievements-section">
+      <section id="certifications" className="section achievements-section">
         <div className="achievements-container">
           <div className="section-header">
-            <h2 className="section-title">Achievements</h2>
+            <h2 className="section-title">Certifications</h2>
             <p className="section-subtitle">
               Verified credentials validating my technical expertise.
             </p>
@@ -541,4 +563,4 @@ const Achievements = () => {
   );
 };
 
-export default Achievements;
+export default Certifications;

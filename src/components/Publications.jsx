@@ -75,7 +75,7 @@ const Publications = () => {
         }
 
         .publications-section {
-          background: var(--bg-primary);
+          background: transparent;
           padding: 100px 0;
           transition: background 0.3s ease;
           border-top: 1px solid var(--border-color);

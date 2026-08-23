@@ -59,7 +59,7 @@ const Contact = () => {
         @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
 
         .contact-section {
-          background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+          background: transparent;
           padding: 60px 0;
           position: relative;
           overflow: hidden;

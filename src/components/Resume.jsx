@@ -9,7 +9,7 @@ const Resume = () => {
         .resume-section {
           position: relative;
           padding: 100px 0;
-          background: var(--bg-primary);
+          background: transparent;
           overflow: hidden;
           width: 100%;
           transition: background 0.3s ease;
@@ -333,7 +333,7 @@ const Resume = () => {
                   <div className="stat-icon"><FaLayerGroup /></div>
                   <div>
                     <div className="stat-value">Full Stack</div>
-                    <div className="stat-label">Java & React</div>
+                    <div className="stat-label">Java & MERN Stack</div>
                   </div>
                 </div>
                 

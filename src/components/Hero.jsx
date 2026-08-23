@@ -363,7 +363,7 @@
 import { FaEnvelope, FaGithub, FaLinkedin, FaDownload } from 'react-icons/fa';
 import { Typewriter } from 'react-simple-typewriter';
 import { Tilt } from 'react-tilt';
-import profilePic from '/profile.jpg'; 
+import profilePic from '/profile1.jpeg'; 
 
 const Hero = () => {
   return (
@@ -375,7 +375,7 @@ const Hero = () => {
           display: flex;
           align-items: center;
           justify-content: center;
-          background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+          background: transparent;
           overflow: hidden;
           padding-top: 80px; 
           transition: background 0.3s ease;
@@ -581,7 +581,7 @@ const Hero = () => {
               I am a{' '}
               <span>
                 <Typewriter
-                  words={['Fullstack Java Developer.','Data Scientist.', 'AI & DS Enthusiast.', 'Tech Innovator.']}
+                  words={['Fullstack Java Developer.',' AI Developer.','MERN Stack Developer', 'Data Science Enthusiast.', 'Tech Innovator.']}
                   loop={0} cursor cursorStyle='|' typeSpeed={80} deleteSpeed={50} delaySpeed={2000}
                 />
               </span>
@@ -615,6 +615,7 @@ const Hero = () => {
           <div className="hero-image-wrapper">
             <Tilt className="Tilt" options={{ max: 25, scale: 1.05, speed: 400 }}>
               <div className="profile-box">
+                 {/* <img src={profilePic} alt="Nithin Kumar" className="profile-img-hover" /> */}
                  <img src={profilePic} alt="Nithin Kumar" className="profile-img-hover" />
               </div>
             </Tilt>

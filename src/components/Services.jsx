@@ -67,7 +67,7 @@ const Services = () => {
     <>
       <style>{`
         .services-section {
-          background: var(--bg-secondary);
+          background: transparent;
           padding: 100px 0;
           transition: background 0.3s ease;
           position: relative;

@@ -2,9 +2,59 @@ import { FaLaptopCode, FaBrain, FaExternalLinkAlt, FaCheckCircle, FaUniversity }
 
 const Internships = () => {
   const internshipData = [
+     {
+      title: "AI & ML DEVELOPER INTERNSHIP (Remote)",
+      issuer: "Vaultsphere AI Technologies Pvt.Ltd",
+      date: "04 Jul 2026",
+      skills: ["Python","AI", "ML","NLP","Generative AI","AWS Cloud","Prompt Engineering"], 
+      pdfLink: "/Vaultsphere_Internship_certificate.pdf", 
+      verifyLink: "/Vaultsphere_Internship_certificate.pdf",
+      icon: <FaUniversity />,
+      certImage: "/Vaultsphere_Internship_certificate.png" 
+    },
+    {
+      title: "RESEARCH INTERNSHIP IIT KHARAGPUR (On-Site)",
+      issuer: "IIT KHARAGPUR",
+      date: "22 Jun 2026",
+      skills: ["Research Project","IoT Solutions","Fullstack Development","AI&ML"], 
+      pdfLink: "/Kharagpur_Internship_certification.PDF", 
+      verifyLink: "https://nptel.ac.in/noc/E_Certificate/NPTELINT26003481330492",
+      icon: <FaUniversity />,
+      certImage: "/Kharagpur_Internship_certification.png" 
+    },
+     {
+      title: "CLOUD COMPUTING FOUNDATIONS VIRTUAL INTERNSHIP (Remote)",
+      issuer: "AICTE-EduSkills",
+      date: "13 Jun 2026",
+      skills: ["Cloud Computing","Google Cloud","Compute Services","Storage Services","Networking","Security"], 
+      pdfLink: "/Cloud Computing Foundations Virtual Internship.pdf", 
+      verifyLink: "https://certificate.eduskillsfoundation.org/verify/4be0bd5fce41623fad84/4be0bd5fce41623fad84",
+      icon: <FaUniversity />,
+      certImage: "/Cloud Computing Foundations Virtual Internship.png" 
+    },
+    {
+      title: "WEB DEVELOPER INTERNSHIP (Remote)",
+      issuer: "SoftGrowTech",
+      date: "18 May 2026",
+      skills: ["HTML5","CSS", "JS","React","TailwindCSS"], 
+      pdfLink: "/SoftGrowTechInternship.pdf", 
+      verifyLink: "/SoftGrowTechInternship.pdf",
+      icon: <FaUniversity />,
+      certImage: "/SoftGrowTechInternship.png" 
+    },
+     {
+      title: "ARTIFICIAL INTELLIGENCE INTERNSHIP (Remote)",
+      issuer: "CodSoft",
+      date: "13 May 2026",
+      skills: ["Python","AI", "ML","NLP","Generative AI","AWS Cloud","Prompt Engineering"], 
+      pdfLink: "/CodSoft_Internship.pdf", 
+      verifyLink: "/CodSoft_Internship.pdf",
+      icon: <FaUniversity />,
+      certImage: "/codsoft_Internship.png" 
+    },
     {
       title: "AWS GEN-AI VIRTUAL INTERNSHIP (Remote)",
-      issuer: "AICTE-EduSkills",
+      issuer: "AICTE-EduSkills", 
       date: "24 Dec 2025",
       skills: ["AI", "ML","NLP","Generative AI","AWS Cloud","Prompt Engineering"], 
       pdfLink: "/NITHIN KUMAR BADDULURI 748893.pdf", 
@@ -46,7 +96,7 @@ const Internships = () => {
   ];
 
   return (
-    <section id="internships" className="internships-section" style={{ background: 'var(--bg-primary)', borderTop: '1px solid var(--border-color)', padding: '100px 0', position: 'relative', overflow: 'hidden' }}>
+    <section id="internships" className="internships-section" style={{ background: 'transparent', borderTop: '1px solid var(--border-color)', padding: '100px 0', position: 'relative', overflow: 'hidden' }}>
       <style>{`
         /* --- SECTION HEADING & SUBHEADING AURA GLOW --- */
         .section-header {
@@ -138,6 +188,8 @@ const Internships = () => {
         }
 
         .icon-box {
+          width: 60px;
+          height: 60px;
           transition: all 0.3s ease;
           display: flex;
           align-items: center;
@@ -257,7 +309,7 @@ const Internships = () => {
               <div className="internship-info">
                 <div className="icon-box" style={{ 
                   fontSize: '2rem', 
-                  minWidth: '60px', 
+                  width: '60px', 
                   height: '60px', 
                   background: 'var(--bg-secondary)',
                   borderRadius: '15px',

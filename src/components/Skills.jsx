@@ -36,12 +36,11 @@ const Skills = () => {
     <>
       <style>{`
         .skills-section {
-          background: var(--bg-secondary); 
+          background: transparent; 
           padding: 100px 0;
           position: relative;
           width: 100%;
           overflow: hidden;
-        
         }
 
         .skills-container {

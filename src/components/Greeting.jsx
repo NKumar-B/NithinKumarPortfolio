@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import profilePic from "/profile1.jpeg";
 
 const Greeting = ({ onComplete }) => {
   const [fadeOut, setFadeOut] = useState(false);
@@ -49,18 +50,13 @@ const Greeting = ({ onComplete }) => {
       
       <div className="greeting-content">
         
-        {/* --- VIDEO CARD WITH 3D TILT --- */}
-        <div className="video-container">
-          <video 
-            autoPlay 
-            loop 
-            muted 
-            playsInline 
-            className="greeting-video"
-          >
-            <source src="/greeting-video.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
+        {/* --- PHOTO CARD WITH 3D TILT --- */}
+        <div className="photo-container">
+          <img 
+            src={profilePic} 
+            alt="Nithin Kumar" 
+            className="greeting-photo"
+          />
         </div>
 
         <h1 className="greeting-text">
@@ -120,7 +116,7 @@ const Greeting = ({ onComplete }) => {
           perspective: 1000px;
         }
 
-        .video-container {
+        .photo-container {
           width: 280px;
           height: 280px;
           margin: 0 auto 30px;
@@ -132,11 +128,11 @@ const Greeting = ({ onComplete }) => {
           animation: tilt-3d 5s infinite ease-in-out;
         }
 
-        .greeting-video {
+        .greeting-photo {
           width: 100%;
           height: 100%;
           object-fit: cover;
-          transform: scale(1.1);
+          transform: scale(1.05);
         }
 
         .greeting-text { 

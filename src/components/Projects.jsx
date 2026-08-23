@@ -57,10 +57,10 @@ const Projects = () => {
     <>
       <style>{`
         .projects-section {
-          background: var(--bg-secondary);
+          background: transparent;
           padding: 100px 0;
-          position: relative;
           transition: background 0.3s ease;
+          border-top: 1px solid var(--border-color);
           overflow: hidden;
         }
 

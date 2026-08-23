@@ -22,7 +22,7 @@ const Navbar = () => {
   // 2. Active Section Detection
   useEffect(() => {
     const handleActiveLink = () => {
-      const sections = ['home', 'about', 'skills','achievements','internships', 'projects','publications','services', 'resume', 'contact'];
+      const sections = ['home', 'about', 'skills','certifications','internships', 'projects','publications','achievements','services', 'resume', 'contact'];
       
       let current = 'home';
       
@@ -102,7 +102,7 @@ const Navbar = () => {
               }} 
             />
 
-            {['Home', 'About','Skills','Achievements','Internships','Projects','Publications','Services', 'Resume', 'Contact'].map((item) => {
+            {['Home', 'About','Skills','Certifications','Internships','Projects','Publications','Achievements','Services', 'Resume', 'Contact'].map((item) => {
               const lowerItem = item.toLowerCase();
               return (
                 <li key={item} style={{ width: isOpen ? '100%' : 'auto' }}>
@@ -160,7 +160,7 @@ const Navbar = () => {
         }
 
         .portfolio-text {
-          font-size: 1.8rem;
+          font-size: 1.2rem;
           font-weight: 900;
           letter-spacing: 2px;
           background: linear-gradient(to right, var(--accent-color), #9333ea);
@@ -176,7 +176,7 @@ const Navbar = () => {
           // color: var(--text-primary);
           // animation: slideIn 0.5s ease-in-out;
 
-          font-size: 1.5rem;
+          font-size: 1.2rem;
           font-weight: 900;
           letter-spacing: 1px;
           background: linear-gradient(to right, var(--accent-color), #9333ea);

@@ -24,7 +24,7 @@ const About = () => {
       <style>{`
         /* Section Background */
         .about-section {
-          background: var(--bg-primary); 
+          background: transparent; 
           padding: 100px 0;
           position: relative;
           overflow: hidden;
