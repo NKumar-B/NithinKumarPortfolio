@@ -5,6 +5,7 @@ Welcome to my portfolio! This is a modern, high-performance web application buil
 
 ## Visual Showcase
 
+<img width="1882" height="841" alt="image" src="https://github.com/user-attachments/assets/17dda9ba-8228-477f-ba75-927c1a00456c" />
 
  
 ---
